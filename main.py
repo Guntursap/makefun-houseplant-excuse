@@ -4,8 +4,9 @@
 def excuse() -> str:
     """Return the plant's petty, wounded, absurdly dignified excuse."""
     return (
-        "Yes, I could have held on, but you came back tanned and calling "
-        "that hotel cactus 'cute,' so I let go out of principle."
+        "I survived two weeks without water just fine, thank you; I resigned "
+        "the moment you came home tanned and called a souvenir succulent "
+        "'just a little friend.'"
     )
 
 
