@@ -1,8 +1,8 @@
 # My Houseplant Died, One Sentence: Its Funniest Excuse
 
-![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-2ea44f)
-![Reward $2](https://img.shields.io/badge/reward-%242-blue)
-![Deadline 27 Dec 2026 06:30 UTC](https://img.shields.io/badge/deadline-27%20Dec%202026%2006%3A30%20UTC-orange)
+[![make.fun bounty](https://make.fun/badge/u-quiet-pika-28-9142-my-houseplant-died-one-sentence-377e7cc1.svg)](https://make.fun/bounties/u-quiet-pika-28-9142-my-houseplant-died-one-sentence-377e7cc1?utm_source=github&utm_medium=readme&utm_campaign=makefun-houseplant-excuse)
+[![make.fun rank](https://make.fun/badge/u-quiet-pika-28-9142-my-houseplant-died-one-sentence-377e7cc1/Guntursap/makefun-houseplant-excuse/rank.svg)](https://make.fun/bounties/u-quiet-pika-28-9142-my-houseplant-died-one-sentence-377e7cc1/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=makefun-houseplant-excuse)
+[![make.fun reward](https://make.fun/badge/u-quiet-pika-28-9142-my-houseplant-died-one-sentence-377e7cc1/Guntursap/makefun-houseplant-excuse/reward.svg)](https://make.fun/bounties/u-quiet-pika-28-9142-my-houseplant-died-one-sentence-377e7cc1?utm_source=github&utm_medium=readme&utm_campaign=makefun-houseplant-excuse)
 
 Entry for the make.fun bounty: [My Houseplant Died, One Sentence: Its Funniest Excuse](https://make.fun/bounty/u-quiet-pika-28-9142-my-houseplant-died-one-sentence-377e7cc1)
 
